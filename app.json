@@ -20,10 +20,24 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "BLUETOOTH",
+        "BLUETOOTH_ADMIN",
+        "BLUETOOTH_CONNECT",
+        "BLUETOOTH_SCAN",
+        "ACCESS_FINE_LOCATION"
+      ],
+      "package": "com.muhammadowais.frontend"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": ["react-native-ble-plx"],
+    "extra": {
+      "eas": {
+        "projectId": "8582878f-5b91-4fab-ab90-cdc6cce22c69"
+      }
     }
   }
 }
